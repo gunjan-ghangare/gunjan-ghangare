@@ -1,242 +1,141 @@
-<table>
-<tr>
+<div align="center">
 
-<td width="35%" valign="top">
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:020617,45:0c4a6e,100:0284c7&height=240&section=header&text=Gunjan%20Ghangare&fontSize=48&fontColor=f8fafc&animation=fadeIn&fontAlignY=26&fontAlign=50&desc=Developer%20%C2%B7%20Bug%20Hunter&descAlignY=40&descAlign=50&descSize=18" width="100%" alt="Gunjan Ghangare — developer and bug hunter" />
 
-<img src="https://github.com/gunjan-ghangare.png" width="180" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1000&color=7DD3FC&center=true&vCenter=true&width=560&height=40&lines=Developer+%C2%B7+Bug+Hunter;B.Tech+IT+at+RTMSSU+%C2%B7+2024-2028;Build+useful+things.+Find+bugs.+Fix+them." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1000&color=0F172A&center=true&vCenter=true&width=560&height=40&lines=Developer+%C2%B7+Bug+Hunter;B.Tech+IT+at+RTMSSU+%C2%B7+2024-2028;Build+useful+things.+Find+bugs.+Fix+them." alt="Developer and bug hunter. B.Tech IT at RTMSSU, 2024–2028. Build useful things, find bugs, fix them." />
+</picture>
 
-<br><br>
+<p><strong>Mumbai, Maharashtra, India</strong></p>
 
-<pre>
-┌──────────────────────────┐
-│       WORKSPACE          │
-├──────────────────────────┤
-│ • Windows                │
-│ • Linux                  │
-│ • Android                │
-│ • GitHub / VS Code       │
-└──────────────────────────┘
-</pre>
+<p>Software development, cybersecurity, bug hunting, open source, cloud, and AI/ML.</p>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=windows,linux,android,github,vscode&perline=5"/>
-</p>
+<a href="https://github.com/gunjan-ghangare"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: gunjan-ghangare" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/gunjanghangare"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: gunjanghangare" /></a>
 
-<pre>
-┌──────────────────────────┐
-│       LANGUAGES          │
-├──────────────────────────┤
-│ • C / C++                │
-│ • Python                 │
-│ • Java                   │
-│ • JavaScript             │
-│ • HTML / CSS             │
-│ • SQL                    │
-└──────────────────────────┘
-</pre>
+</div>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css,mysql&perline=4"/>
-</p>
+## About
 
-<pre>
-┌──────────────────────────┐
-│      TOOLKIT             │
-├──────────────────────────┤
-│ • Git                    │
-│ • GitHub                 │
-│ • Docker                 │
-│ • Linux                  │
-│ • Cloud                  │
-│ • APIs                   │
-└──────────────────────────┘
-</pre>
+Developer, bug hunter, problem solver, and open-source enthusiast. Still learning.
+
+```text
+gunjan@mumbai:~$ whoami
+developer
+bug hunter
+problem solver
+open source enthusiast
+still learning
+
+gunjan@mumbai:~$ cat mission.txt
+build useful things
+find bugs
+break things responsibly
+fix things
+learn something new every day
+```
+
+## Tech stack
+
+C, C++, Python, Java, JavaScript, HTML, CSS, and SQL. Git, GitHub, Docker, Linux, AWS, Firebase, VS Code, Windows, Android, and APIs.
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,firebase&perline=3"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css,mysql,git,github,docker,linux,aws,firebase,vscode,windows&perline=8" alt="C, C++, Python, Java, JavaScript, HTML, CSS, MySQL, Git, GitHub, Docker, Linux, AWS, Firebase, VS Code, Windows" />
 </p>
 
+## Projects
 
-</td>
+### [Java Security Analyzer](https://github.com/gunjan-ghangare/JavaSecurityAnalyzer)
 
-<td width="65%" valign="top">
+A security toolkit in two editions. The JavaFX desktop app checks password strength, scans ports, encrypts files with AES-256 and RSA-2048, and turns the results into a risk score. The web edition is a static site: in-browser password analysis and AES-GCM encryption, with no backend.
 
-### Personal Information
+`Java` · `JavaFX` · `Web Crypto`
 
-<pre>
-class Developer {
+### [ReceiptReady](https://github.com/gunjan-ghangare/Recipt-Ready-)
 
-public:
+Turns a photo of a receipt into a draft expense. Amazon Textract reads the merchant, date, total, and line items. Amazon Bedrock suggests a category. Nothing is saved as approved until a person accepts it. The web app is React and TypeScript. The API is Python on AWS SAM, with Cognito, S3, and DynamoDB. A browser demo runs on sample receipts and does not need an AWS account.
 
-    string NAME       = "Gunjan Ghangare";
+`TypeScript` · `React` · `Python` · `AWS`
 
-    string ROLE       =
-        "Developer • Bug Hunter";
+### [Yellow Bus](https://github.com/gunjan-ghangare/yellow-bus-app)
 
-    string LOCATION   =
-        "Maharashtra, India";
+A Flutter app that connects school-bus drivers and parents: route tracking, ETA prediction, attendance, and SOS alerts. Built for Ideation Competition 3.0. Location on the map is simulated. [Web demo](https://gunjan-ghangare.github.io/yellow-bus-app/).
 
-    string EDUCATION  =
-        "B.Tech Information Technology";
+`Flutter` · `Dart`
 
-    string GITHUB     =
-        "<a href="https://github.com/gunjan-ghangare">github.com/gunjan-ghangare</a>";
+### [Campus Shelf](https://github.com/gunjan-ghangare/CAMPUS-SHELF)
 
-    string LINKEDIN   =
-        "<a href="https://www.linkedin.com/in/gunjanghangare">linkedin.com/in/gunjanghangare</a>";
+An animated campus library in the browser: sign-in, searchable book browsing, and an admin console. There is no server. Demo accounts and sessions stay in local storage.
 
-    vector&lt;string&gt; INTERESTS = {
-        "Software Development",
-        "Cyber Security",
-        "Bug Hunting",
-        "Open Source",
-        "Cloud Computing",
-        "AI / ML"
-    };
+`HTML` · `CSS` · `JavaScript`
 
-};
-</pre>
+### [GitLang Detector](https://github.com/gunjan-ghangare/GitHub-Lang-Detector)
 
-### About Me
+Looks up a GitHub username, counts public repositories by primary language, and charts the mix along with profile stats and top repositories. React app. An optional token is used only for that session. [Try it](https://gunjan-ghangare.github.io/GitHub-Lang-Detector/).
 
-<pre>
-[✓] Developer
-[✓] Bug Hunter
-[✓] Problem Solver
-[✓] Open Source Enthusiast
-[✓] Constantly Learning
+`React` · `JavaScript` · `GitHub API`
 
-&gt; Current mission:
+## Community
 
-Build useful things.
-Find bugs.
-Break things responsibly.
-Fix things.
-Learn something new every day.
-</pre>
+- **Technical Lead**, AWS Student Builder Group at RTMSSU
+- **Assistant Organiser**, AWS Student Builder Group at RTMSSU
+- **Co-Organiser**, IBM User Group Nagpur
+- **Organiser**, OpenSearch User Group Mumbai
 
-### Skills
+## Education
 
-<pre>
-Programming
-████████████████████░░ 90%
-
-Git &amp; GitHub
-██████████████████░░░░ 85%
-
-Cybersecurity
-████████████████░░░░░░ 80%
-
-Linux
-████████████████░░░░░░ 80%
-
-Cloud
-██████████████░░░░░░░░ 70%
-
-Web Development
-████████████████░░░░░░ 80%
-</pre>
-
-### Projects
-
-<pre>
-┌──────────────────────────────────────────────┐
-│ PROJECT 01                                   │
-│ JavaSecurityAnalyzer                         │
-│                                              │
-│ &gt; Security analysis desktop application   │
-│ &gt; Weak password detection                 │
-│ &gt; Open-port &amp; vulnerability detection │
-│ &gt; AES / RSA file encryption               │
-│ &gt; Risk scoring system                     │
-│                                              │
-│ Technologies: Java • Cybersecurity           │
-└──────────────────────────────────────────────┘
-
-┌──────────────────────────────────────────────┐
-│ PROJECT 02                                   │
-│ CAMPUS-SHELF                                 │
-│                                              │
-│ &gt; Library &amp; learning management system│
-│ &gt; Educational environment                 │
-│ &gt; Modern web interface                    │
-│                                              │
-│ Technologies: JavaScript • Web               │ 
-└──────────────────────────────────────────────┘
-
-┌──────────────────────────────────────────────┐
-│ PROJECT 03                                   │
-│ Language Detector                            │
-│                                              │
-│ &gt; GitHub programming language analysis    │
-│ &gt; Language statistics generation          │
-│                                              │
-│ Technologies: Python • GitHub API            │
-└──────────────────────────────────────────────┘
-</pre>
-
-### Education
-
-<pre>
-[2024 - 2028]
-
-B.Tech — Information Technology
-
+**B.Tech, Information Technology** · 2024–2028  
 Ratan Tata Maharashtra State Skills University
 
-Focus:
+Focus: computer science, software development, cybersecurity, cloud computing, and artificial intelligence.
 
-• Computer Science
-• Software Development
-• Cybersecurity
-• Cloud Computing
-• Artificial Intelligence
-</pre>
-
-### Experience
-
-<pre>
-01. Technical Lead
-    AWS Student Builder Group @ RTMSSU
-
-02. Assistant Organiser
-    AWS Student Builder Group @ RTMSSU
-
-03. Co-Organiser
-    IBM User Group Nagpur
-
-04. Organiser
-    OpenSearch User Group Mumbai 
-</pre>
-
-### Connect
-
-<pre>
-GitHub    → <a href="https://github.com/gunjan-ghangare">github.com/gunjan-ghangare</a>
-LinkedIn  → <a href="https://www.linkedin.com/in/gunjanghangare">linkedin.com/in/gunjanghangare</a>
-
-[✓] Connection established.
-</pre>
-
-</td>
-
-</tr>
-</table>
-
----
+## GitHub
 
 <div align="center">
 
-<pre>
-╔══════════════════════════════════════════════╗
-║                                              ║
-║       "BE THE CHANGE YOU WANT TO SEE."       ║
-║                                              ║
-║                 — Nims Dai                   ║
-║                                              ║
-╚══════════════════════════════════════════════╝
-</pre>
+<a href="https://github.com/gunjan-ghangare">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=gunjan-ghangare&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&custom_title=GitHub%20Stats&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9&icon_color=38bdf8&ring_color=38bdf8" />
+    <img src="https://github-stats-extended.vercel.app/api?username=gunjan-ghangare&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&custom_title=GitHub%20Stats&bg_color=ffffff&title_color=0f172a&text_color=334155&icon_color=0369a1&ring_color=0369a1" alt="GitHub stats for gunjan-ghangare" />
+  </picture>
+</a>
+<br>
 
-<sub>Thanks for stopping by ✦ Let's build something useful.</sub>
+<a href="https://github.com/gunjan-ghangare">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=gunjan-ghangare&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=e6edf3&text_color=c9d1d9" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=gunjan-ghangare&layout=compact&hide_border=true&langs_count=8&bg_color=ffffff&title_color=0f172a&text_color=334155" alt="Most used languages on GitHub" />
+  </picture>
+</a>
+<br>
+
+<a href="https://github.com/gunjan-ghangare">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=gunjan-ghangare&hide_border=true&background=0D1117&ring=38BDF8&fire=FBBF24&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E&stroke=0D1117&border=0D1117" />
+    <img src="https://streak-stats.demolab.com?user=gunjan-ghangare&hide_border=true&background=FFFFFF&ring=0369A1&fire=F59E0B&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=334155&sideLabels=64748B&dates=64748B&stroke=FFFFFF&border=FFFFFF" alt="GitHub contribution streak for gunjan-ghangare" />
+  </picture>
+</a>
+<br>
+
+<a href="https://github.com/gunjan-ghangare">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gunjan-ghangare&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=7dd3fc&area=true&hide_border=true&area_color=0ea5e9&title_color=e6edf3&custom_title=Contribution%20activity" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gunjan-ghangare&bg_color=ffffff&color=334155&line=0369a1&point=0284c7&area=true&hide_border=true&area_color=0369a1&title_color=0f172a&custom_title=Contribution%20activity" width="100%" alt="Contribution activity graph for gunjan-ghangare" />
+  </picture>
+</a>
+
+</div>
+
+<div align="center">
+
+<p><em>"Be the change you want to see."</em></p>
+<p>— Nims Dai</p>
+<p>Thanks for stopping by. Let's build something useful.</p>
+
+<a href="https://github.com/gunjan-ghangare">GitHub</a>
+&nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/gunjanghangare">LinkedIn</a>
 
 </div>
