@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=e8eef5&height=156&section=header&text=Gunjan%20Ghangare&fontSize=46&fontColor=0f172a&animation=fadeIn&fontAlignY=40&fontAlign=50&desc=developer%20and%20bug%20hunter&descAlignY=64&descAlign=50&descSize=18" width="100%" alt="Gunjan Ghangare, developer and bug hunter" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=e8eef5&height=156&section=header&text=Gunjan%&fontSize=46&fontColor=0f172a&animation=fadeIn&fontAlignY=40&fontAlign=50&desc=developer%20and%20bug%20hunter&descAlignY=64&descAlign=50&descSize=18" width="100%" alt="Gunjan Ghangare, developer and bug hunter" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=1d4ed8&height=8&section=header&text=%20&fontSize=1" width="100%" alt="" />
 
