@@ -49,15 +49,7 @@ A photo of a receipt becomes a draft expense. Amazon Textract reads the merchant
 <code>TypeScript</code> · <code>React</code> · <code>Python</code> · <code>AWS</code>
 
 </td></tr>
-<tr><td>
 
-<strong><a href="https://github.com/gunjan-ghangare/yellow-bus-app">Yellow Bus</a></strong>
-
-A Flutter app that connects school-bus drivers and parents: route tracking, ETA prediction, attendance, and SOS alerts. Built for Ideation Competition 3.0. Location on the map is simulated. <a href="https://gunjan-ghangare.github.io/yellow-bus-app/">Web demo</a>.
-
-<code>Flutter</code> · <code>Dart</code>
-
-</td></tr>
 <tr><td>
 
 <strong><a href="https://github.com/gunjan-ghangare/CAMPUS-SHELF">Campus Shelf</a></strong>
