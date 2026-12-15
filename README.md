@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=1d4ed8&height=8&section=header&text=%20&fontSize=1" width="100%" alt="" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1200&pause=3200&color=E2E8F0&center=true&vCenter=true&width=640&height=40&lines=I%27m+Gunjan;I+build+useful+things+then+I+hunt+bugs;B.Tech+IT+at+RTMSSU+2024-2028" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1200&pause=3200&color=E2E8F0&center=true&vCenter=true&width=640&height=40&lines=I%27m+Gunjan;I+build+useful+things+then+I+hunt+bugs" />
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=1200&pause=3200&color=0F172A&center=true&vCenter=true&width=640&height=40&lines=I%27m+Gunjan;I+build+useful+things+then+I+hunt+bugs;B.Tech+IT+at+RTMSSU+2024-2028" alt="I'm Gunjan. I build useful things then I hunt bugs. B.Tech IT at RTMSSU 2024-2028." />
 </picture>
 
